@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivang Sharma, game developer</title>
+<meta name="claude:search" content="A game developer's portfolio themed on a hand-painted dark forest: your cursor or finger is a spirit fox's light that brings the dead forest back to life, and the bloom slowly withers again. It shows three Unity games, a painterly side-scroller, a sushi truck sorting puzzle and an island HTML learning game, each in its own colours, then services and contact. Also known as a game dev portfolio or freelancer showcase.">
+<link rel="icon" href="img/hl_badge_sm.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Alegreya+Sans:wght@400;500;700&family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c1512;--deep:#07100d;--ink:#e6eee4;--mute:#a9bbb0;--jade:#8ff0cf;--glow:#c9fff0;--moss:#24382f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IM Fell English",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:clamp(14px,3vw,36px);padding:14px max(5vw,16px);background:linear-gradient(#07100dd9,#07100d00)}
+nav .mark{display:flex;align-items:center;gap:10px;font-family:"IM Fell English SC",Georgia,serif;font-size:20px;text-decoration:none;margin-inline-end:auto}
+nav .mark i{width:12px;height:12px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px 3px #8ff0cf99,0 0 26px 8px #8ff0cf40}
+nav a.l{text-decoration:none;color:var(--mute);font-size:16px;padding:10px 2px}
+nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
+nav a.hire{text-decoration:none;border:1px solid #8ff0cf80;border-radius:999px;padding:9px 16px;font-size:15px;color:var(--glow)}
+nav a.hire:hover{background:#8ff0cf1a}
+@media(max-width:560px){nav a.l{display:none}}
+</style>
+<nav aria-label="Main">
+  <a class="mark" href="#top"><i></i>Shivang Sharma</a>
+  <a class="l" href="#work">Work</a>
+  <a class="l" href="#services">Services</a>
+  <a class="hire" href="#contact">Hire me</a>
+</nav>
+
+<style>
+.hero{position:relative;height:min(100svh,940px);min-height:560px;overflow:hidden;background:#0a1210 url(img/glade_dead.webp) center/cover no-repeat;touch-action:pan-y}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(90deg,#07100df2 0%,#07100db3 38%,#07100d00 70%),linear-gradient(0deg,#0c1512 0%,#0c151200 26%);pointer-events:none}
+.hero .copy{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:clamp(40px,9vh,110px);max-width:620px;pointer-events:none}
+.hero h1{font-size:clamp(44px,7vw,84px);text-shadow:0 2px 24px #000}
+.hero h1 em{display:block;font-style:italic;font-size:.5em;color:var(--jade);margin-top:.35em}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#d6e2d9;max-width:34em;margin:22px 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;pointer-events:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px}
+.btn.lit{background:var(--glow);color:#06221a;box-shadow:0 0 0 1px #c9fff0,0 6px 30px #8ff0cf55}
+.btn.ghost{border:1px solid #e6eee466;color:var(--ink)}
+.btn:focus-visible{outline:3px solid var(--jade);outline-offset:3px}
+.hint{position:absolute;right:max(5vw,16px);bottom:28px;font-family:"IM Fell English",serif;font-style:italic;color:#c9fff0cc;font-size:16px;pointer-events:none}
+@media(max-width:700px){.hint{display:none}.hero .veil{background:linear-gradient(0deg,#0c1512 8%,#07100dcc 45%,#07100d33 100%)}}
+</style>
+<header class="hero" id="top">
+  <canvas id="bloom" aria-hidden="true"></canvas>
+  <div class="veil"></div>
+  <div class="copy">
+    <h1>Shivang Sharma<em>Unity game developer</em></h1>
+    <p>I make games feel alive: smooth controls, hand-made effects, clean UI and cutscenes that hold together. I also fix and finish other people's Unity projects.</p>
+    <div class="cta"><a class="btn lit" href="#work">See the games</a><a class="btn ghost" href="#contact">Tell me what's broken</a></div>
+  </div>
+  <div class="hint">Your cursor is the fox's light. The forest grows where it passes, then fades.</div>
+</header>
+
+<style>
+.lede{background:var(--bg)}
+.lede .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.lede h2{font-size:clamp(32px,4.4vw,52px)}
+.lede p{color:var(--mute);margin:0;max-width:36em}
+.worlds{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.worlds a{display:flex;align-items:center;gap:10px;text-decoration:none;padding:8px 14px 8px 8px;border-radius:999px;background:#ffffff0d;font-size:15px}
+.worlds img{width:32px;height:32px;border-radius:9px}
+@media(max-width:760px){.lede .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lede" id="work">
+  <div class="wrap">
+    <h2>Three games, built in Unity 6, each in a world of its own.</h2>
+    <div>
+      <p>A painted forest, a sushi kitchen and a sunny island. Each one taught me something different: atmosphere and feel, mobile puzzle systems, and data-driven UI. Everything below is my own work, made with C#, Blender and art I generated and directed.</p>
+      <div class="worlds">
+        <a href="#hollowlight"><img src="img/hl_badge_sm.png" alt="">Hollowlight</a>
+        <a href="#sushi"><img src="img/su_icon.webp" alt="">Sushi Sort</a>
+        <a href="#learn"><img src="img/lh_icon.webp" alt="">Learn HTML</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.game .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.game h2{font-size:clamp(36px,5vw,58px)}
+.game .kind{font-family:"IM Fell English",serif;font-style:italic;font-size:19px;margin:10px 0 18px}
+.game p{margin:0 0 16px;max-width:34em}
+.game ul.did{margin:18px 0 22px;padding:0;list-style:none;display:grid;gap:10px}
+.game ul.did li{padding-inline-start:26px;position:relative}
+.game ul.did li::before{content:"";position:absolute;left:4px;top:.55em;width:9px;height:9px;border-radius:50%;background:currentColor;opacity:.7}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tech li{font-size:14px;padding:5px 12px;border-radius:999px}
+.status{margin-top:18px;font-size:15px;opacity:.85}
+.figs{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,48px);margin:8px 0 22px}
+.figs b{display:block;font-size:clamp(34px,4.6vw,54px);line-height:1}
+.figs span{font-size:15px;opacity:.85}
+@media(max-width:860px){.game .wrap{grid-template-columns:minmax(0,1fr)}.game .art{order:-1}}
+/* Hollowlight */
+#hollowlight{background:radial-gradient(120% 90% at 85% 40%,#123228 0%,var(--deep) 60%)}
+#hollowlight .kind{color:var(--jade)}
+#hollowlight .tech li{background:#8ff0cf14;color:var(--glow)}
+.hl-logo{display:grid;justify-items:center;gap:18px}
+.hl-logo img{width:min(100%,440px);filter:drop-shadow(0 26px 44px #000b)}
+.game .reel{margin:clamp(36px,5vw,64px) auto 0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.reel video{width:100%;aspect-ratio:2312/1288;border-radius:10px;background:#000;box-shadow:0 30px 70px #000c}
+.reel figcaption{font-family:"IM Fell English",serif;font-style:italic;color:var(--mute);font-size:15px}
+.hl-logo figcaption{font-family:"IM Fell English",serif;font-style:italic;color:var(--mute);font-size:15px;text-align:center;max-width:26em}
+.hl-title{display:flex;align-items:center;gap:16px;font-family:"IM Fell English SC",Georgia,serif}.hl-title img{width:clamp(56px,7vw,84px);height:auto}
+</style>
+<section class="band game" id="hollowlight">
+  <div class="wrap">
+    <div>
+      <h2 class="hl-title"><img src="img/hl_badge.webp" alt="">Hollowlight</h2>
+      <div class="kind">A hand-painted 2.5D side-scroller about a spirit fox healing a dying forest</div>
+      <p>The forest's guardian gives the last of her light to a sleeping fox. You play the fox, purifying creatures of the Hollow and bringing the land back to life. This site is built on it: your cursor up top works like the fox's light.</p>
+      <ul class="did">
+        <li>A cinematic intro where painted scenes come alive: the land turns green under her steps while birds, deer and butterflies gather, all timed to narration and music.</li>
+        <li>Brush-style particle effects, a painted shockwave and a dry-brush slash trail instead of stock glowing circles.</li>
+        <li>Custom URP UI shaders for painted reveals and cloth and hair sway.</li>
+        <li>The fox rigged and animated in Blender with my own pose and ground-contact scripts: a curled sleep loop and a wake-up.</li>
+        <li>Three moves (tail whip, glow pulse, headbutt), enemies, floating platforms, save shrines and a painted HUD.</li>
+      </ul>
+      <ul class="tech"><li>Unity 6 URP</li><li>C#</li><li>HLSL shaders</li><li>Blender + Python</li><li>Custom cutscene system</li></ul>
+      <div class="status">In development: intro, prologue level and Chapter 1 design done.</div>
+    </div>
+    <figure class="art hl-logo" style="margin:0">
+      <img src="img/hl_print.webp" alt="Hollowlight logo: a linocut-style fox curled asleep in a ring of leaves, its white tail tip glowing">
+      <figcaption>The game's logo, in the style of a two-colour linocut print: the fox asleep, her tail tip lit.</figcaption>
+    </figure>
+  </div>
+  <figure class="wrap reel">
+    <video src="img/hl_play.mp4" poster="img/hl_poster.jpg" controls preload="metadata" playsinline></video>
+    <figcaption>Recorded in the Unity editor: the living intro, the fox waking, and the first part of the prologue.</figcaption>
+  </figure>
+</section>
+
+<style>
+#sushi{background:#3b1f12;color:#fff1e3;background-image:radial-gradient(90% 70% at 15% 30%,#6a3417 0%,#3b1f12 65%)}
+#sushi h2,#sushi .figs b{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;letter-spacing:-.5px}
+#sushi .kind{color:#ffb27a;font-family:"Baloo 2",system-ui,sans-serif;font-style:normal;font-weight:600}
+#sushi .figs b{color:#ffb27a}
+#sushi .tech li{background:#ffffff14}
+.su-art{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:14px;align-items:end}
+.su-art .phone{border-radius:28px;overflow:hidden;border:6px solid #1c0e07;box-shadow:0 30px 60px #0009;background:#000}
+.su-art .phone video{width:100%;display:block;aspect-ratio:666/1302}
+.su-art .side{display:grid;gap:12px}
+.su-art .icon{width:46%;border-radius:22%;box-shadow:0 14px 30px #0008;justify-self:start}
+.su-art .stalls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.su-art .pieces{border-radius:14px;background:#ffffff10;padding:8px}
+.apk{display:inline-flex;align-items:center;gap:10px;margin-top:18px;min-height:48px;padding:0 20px;border-radius:999px;background:#ff8a4c;color:#2a1206;font-weight:700;text-decoration:none}
+</style>
+<section class="band game" id="sushi">
+  <div class="wrap">
+    <div>
+      <h2>Sushi Sort Master Chef</h2>
+      <div class="kind">Hybrid-casual puzzle: Bus Jam meets colour sorting</div>
+      <p>Tap sushi delivery trucks out of a jammed grid into four parking bays, to pack the coloured sushi boxes flowing round a kitchen conveyor. Tap greedily and you deadlock, so you have to read ahead.</p>
+      <div class="figs"><div><b>1,000</b><span>levels, all checked solvable</span></div><div><b>35</b><span>restaurant chapters</span></div><div><b>8</b><span>difficulty tiers</span></div></div>
+      <ul class="did">
+        <li>Trucks steer along curved routes, or lunge and bounce back when their path is blocked.</li>
+        <li>A level generator and validator that proves every one of the 1,000 levels can be solved, with a boss level every 10th.</li>
+        <li>Boosters, daily rewards, shop, collection and league screens, sound, music and haptics.</li>
+        <li>Ad, in-app purchase and analytics slots behind one adapter layer, ready for AdMob, AppLovin MAX, Unity IAP and Firebase.</li>
+      </ul>
+      <ul class="tech"><li>Unity 6</li><li>C#</li><li>Android, portrait</li><li>Procedural levels</li></ul>
+      <div class="status">Playable Android APK ready. Not yet on Google Play.</div>
+    </div>
+    <div class="art su-art">
+      <div class="phone"><video src="img/su_play.mp4" poster="img/su_poster.jpg" controls preload="metadata" playsinline muted loop aria-label="Sushi Sort gameplay recording"></video></div>
+      <div class="side">
+        <img class="icon" src="img/su_icon.webp" alt="App icon: a smiling sushi on a wooden board">
+        <div class="stalls"><img src="img/su_stall6.webp" alt="Sakura House restaurant"><img src="img/su_stall13.webp" alt="Asakusa Temple restaurant"><img src="img/su_stall1.webp" alt="Street cart restaurant"></div>
+        <img class="pieces" src="img/su_pieces.webp" alt="Sheet of sushi pieces and boxes in six colours">
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#learn{background:#0d5c8a;color:#f4fbff;background-image:linear-gradient(180deg,#0b4f78 0%,#1479b0 100%)}
+#learn h2{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;letter-spacing:-.5px}
+#learn .kind{color:#ffe08a;font-family:"Baloo 2",system-ui,sans-serif;font-style:normal;font-weight:600}
+#learn .figs b{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;color:#ffe08a}
+#learn .tech li{background:#ffffff1f}
+.lh-art{position:relative}
+.lh-art{display:grid;justify-items:center}
+.lphone{width:min(100%,320px);border-radius:28px;overflow:hidden;border:6px solid #072c44;box-shadow:0 30px 60px #04263c99;background:#000}
+.lphone video{width:100%;display:block;aspect-ratio:598/1288}
+.lh-art .tiko{position:absolute;width:26%;left:0;bottom:-4%;filter:drop-shadow(0 12px 14px #0005)}
+.lh-art .bubble{position:absolute;left:20%;bottom:-8%;background:#fff;color:#0b3f5e;border-radius:16px;padding:10px 14px;font-size:15px;max-width:58%;box-shadow:0 10px 24px #0004}
+.lh-art .bubble code{background:#e8f4fb;padding:1px 6px;border-radius:6px}
+#learn .wrap{padding-bottom:clamp(24px,4vw,40px)}
+</style>
+<section class="band game" id="learn">
+  <div class="wrap">
+    <div>
+      <h2>Learn HTML</h2>
+      <div class="kind">A mobile game that teaches HTML across 9 islands, with Tiko the crab</div>
+      <p>Each level starts with a short lesson, then a game: a quiz with three hearts, tapping code blocks into order, or filling the blanks in real code while a live preview of the page updates.</p>
+      <div class="figs"><div><b>84</b><span>levels</span></div><div><b>9</b><span>islands</span></div><div><b>3</b><span>game types</span></div></div>
+      <ul class="did">
+        <li>Every screen built in C# with uGUI and TextMeshPro, in one simple scene.</li>
+        <li>All lessons and levels load from one data file, converted from the web version.</li>
+        <li>A small HTML checker in C# grades answers, points at the wrong blank and draws the live preview.</li>
+        <li>A built-in test confirms all 84 levels can be solved. Stars save on the phone; notches and the back button are handled.</li>
+      </ul>
+      <ul class="tech"><li>Unity 6, 2D URP</li><li>C#</li><li>uGUI + TextMeshPro</li><li>JSON-driven content</li></ul>
+      <div class="status">Runs at phone size in the editor. Android build in progress.</div>
+    </div>
+    <div class="art lh-art">
+      <div class="lphone"><video src="img/lh_play.mp4" poster="img/lh_poster.jpg" controls preload="metadata" playsinline muted loop aria-label="Learn HTML gameplay recording"></video></div>
+      <img class="tiko" src="img/lh_tiko.webp" alt="Tiko, a smiling crab in a blue hat">
+      <div class="bubble">Put <code>&lt;h1&gt;</code> in blank 1, and watch the heading appear.</div>
+    </div>
+  </div>
+</section>
+
+<style>
+#services{background:var(--bg)}
+#services h2{font-size:clamp(34px,4.6vw,54px);max-width:16em}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(18px,3vw,34px) clamp(24px,4vw,56px);margin-top:clamp(28px,4vw,48px)}
+.svc h3{font-size:25px;margin-bottom:8px;color:var(--glow)}
+.svc p{margin:0;color:var(--mute)}
+.path{margin-top:clamp(40px,6vw,80px);padding-top:clamp(28px,4vw,44px);border-top:1px solid #8ff0cf26}
+.path h3{font-size:clamp(26px,3vw,34px);margin-bottom:22px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:22px;list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding-top:34px}
+.steps li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--glow);box-shadow:0 0 12px 4px #8ff0cf66}
+.steps li::after{content:"";position:absolute;left:26px;right:-6px;top:11px;height:2px;background:linear-gradient(90deg,#8ff0cf66,#8ff0cf00)}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:var(--mute)}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>What I can do for your game</h2>
+    <div class="svc">
+      <div><h3>Polish a nearly finished game</h3><p>Hit effects, sounds, camera, controls, menus and transitions, so it feels ready to launch.</p></div>
+      <div><h3>Fix bugs in your Unity project</h3><p>I reproduce the problem, fix the cause and explain what changed, without breaking what works.</p></div>
+      <div><h3>Effects and animation</h3><p>Painterly or juicy particle effects, shaders, and characters rigged and animated in Blender.</p></div>
+      <div><h3>UI from your designs</h3><p>Responsive mobile UI that fits every phone, with the small animations that make it feel premium.</p></div>
+      <div><h3>Puzzle and level systems</h3><p>Level generators, solvability checks and progression, like the 1,000 levels in Sushi Sort.</p></div>
+      <div><h3>Small prototypes</h3><p>A playable version of your idea in days, to test the fun before you build the rest.</p></div>
+    </div>
+    <div class="path">
+      <h3>How a job goes</h3>
+      <ol class="steps">
+        <li><b>I play your build first</b><span>and send a list of what I'd change, so you agree the scope before I start.</span></li>
+        <li><b>Small milestones</b><span>Each one ends with a short video of the change working in your game.</span></li>
+        <li><b>Clean handover</b><span>Your code style kept, comments where they help, and a note of every change.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{position:relative;overflow:hidden;background:var(--deep) url(img/glade_green.webp) center/cover no-repeat}
+#contact::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0c1512 0%,#07100dd9 35%,#07100dee 100%)}
+#contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+#contact h2{font-size:clamp(38px,5.4vw,64px)}
+#contact p{color:#d6e2d9;max-width:30em}
+.reach{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.reach li{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px 18px;border-radius:14px;background:#ffffff0d;border:1px solid #8ff0cf26}
+.reach span{color:var(--mute)}
+.reach b{font-weight:500;overflow-wrap:anywhere}
+.reach a{color:var(--glow);text-decoration-color:#8ff0cf66;text-underline-offset:3px}
+@media(max-width:800px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);color:var(--mute);font-size:14px;padding:22px max(5vw,16px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+<section class="band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Have a game that needs light?</h2>
+      <p>Send me your build or a short video of the problem. I reply within a few hours, and I'll tell you honestly whether I'm the right person for it.</p>
+    </div>
+    <ul class="reach">
+      <li><span>Email</span><b><a href="mailto:shivangsha8233@gmail.com">shivangsha8233@gmail.com</a></b></li>
+      <li><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/shivang-sharma-b1868234a/">Shivang Sharma</a></b></li>
+      <li><span>Based in</span><b>India, working remotely</b></li>
+    </ul>
+  </div>
+</section>
+<footer><span>Shivang Sharma, Unity game developer</span><span>Art in the games was generated and directed by me for my own projects.</span></footer>
+
+<script>
+{
+const hero=document.querySelector('.hero'),cv=document.getElementById('bloom'),ctx=cv.getContext('2d');
+const green=new Image();green.src='img/glade_green.webp';
+const mask=document.createElement('canvas'),mx=mask.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,dpr=1,cover=null,ptr=null,lastMove=-1e9,t0=performance.now(),run=true,raf=0;
+function size(){
+  dpr=Math.min(window.devicePixelRatio||1,1.5);W=hero.clientWidth;H=hero.clientHeight;
+  cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  mask.width=Math.round(W/2);mask.height=Math.round(H/2);
+  const ir=1279/715,r=W/H;cover=r>ir?{w:W,h:W/ir}:{w:H*ir,h:H};cover.x=(W-cover.w)/2;cover.y=(H-cover.h)/2;
+}
+function bloom(x,y,s){
+  const k=0.5;
+  for(let i=0;i<5;i++){
+    const a=Math.random()*6.283,d=Math.random()*s*.55,r=s*(.35+Math.random()*.45);
+    const px=(x+Math.cos(a)*d)*k,py=(y+Math.sin(a)*d)*k,rr=r*k;
+    const g=mx.createRadialGradient(px,py,0,px,py,rr);
+    g.addColorStop(0,'rgba(255,255,255,.85)');g.addColorStop(.6,'rgba(255,255,255,.35)');g.addColorStop(1,'rgba(255,255,255,0)');
+    mx.fillStyle=g;mx.beginPath();mx.arc(px,py,rr,0,6.283);mx.fill();
+  }
+}
+function wander(t){
+  const s=t/1000;
+  return {x:W*(.62+.24*Math.sin(s*.31)+.06*Math.sin(s*1.13)),y:H*(.5+.22*Math.sin(s*.47+1.2)+.05*Math.cos(s*1.7))};
+}
+function draw(t){
+  if(!green.complete||!W)return;
+  mx.globalCompositeOperation='destination-out';mx.fillStyle='rgba(0,0,0,.018)';mx.fillRect(0,0,mask.width,mask.height);
+  mx.globalCompositeOperation='source-over';
+  const live=ptr&&t-lastMove<2500, p=live?ptr:wander(t-t0);
+  bloom(p.x,p.y,Math.max(70,Math.min(W,H)*.16));
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,W,H);
+  ctx.drawImage(green,cover.x,cover.y,cover.w,cover.h);
+  ctx.globalCompositeOperation='destination-in';ctx.drawImage(mask,0,0,W,H);
+  ctx.globalCompositeOperation='lighter';
+  const g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,90);
+  g.addColorStop(0,'rgba(201,255,240,.55)');g.addColorStop(.25,'rgba(143,240,207,.22)');g.addColorStop(1,'rgba(143,240,207,0)');
+  ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,90,0,6.283);ctx.fill();
+  ctx.fillStyle='rgba(235,255,250,.9)';ctx.beginPath();ctx.arc(p.x,p.y,3.2,0,6.283);ctx.fill();
+}
+function loop(t){draw(t);if(run)raf=requestAnimationFrame(loop)}
+function at(e){const r=hero.getBoundingClientRect();ptr={x:e.clientX-r.left,y:e.clientY-r.top};lastMove=performance.now()}
+hero.addEventListener('pointermove',at);hero.addEventListener('pointerdown',at);
+const ro=new ResizeObserver(()=>{size();if(still)paintStill()});ro.observe(hero);
+function paintStill(){
+  mx.clearRect(0,0,mask.width,mask.height);
+  for(let i=0;i<40;i++){const p=wander(i*700);bloom(p.x,p.y,Math.min(W,H)*.2)}
+  draw(0);
+}
+green.onload=()=>{size();if(still){paintStill();return}raf=requestAnimationFrame(loop)};
+if(!still){
+  const io=new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!run){run=true;raf=requestAnimationFrame(loop)}else if(!v){run=false;cancelAnimationFrame(raf)}});
+  io.observe(hero);
+}
+}
+</script>
+</body>
+</html>
